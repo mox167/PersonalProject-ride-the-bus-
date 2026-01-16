@@ -1,0 +1,7 @@
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\obj\Debug\ProgettoRideTheBus.Murizzi.csproj.AssemblyReference.cache
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\obj\Debug\ProgettoRideTheBus.Murizzi.csproj.CoreCompileInputs.cache
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\bin\Debug\ProgettoRideTheBus.Murizzi.exe.config
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\bin\Debug\ProgettoRideTheBus.Murizzi.exe
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\bin\Debug\ProgettoRideTheBus.Murizzi.pdb
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\obj\Debug\ProgettoRideTheBus.Murizzi.exe
+C:\Users\Simone Murizzi\source\repos\ProgettoRideTheBus.Murizzi\ProgettoRideTheBus.Murizzi\obj\Debug\ProgettoRideTheBus.Murizzi.pdb
